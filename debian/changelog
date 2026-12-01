@@ -1,3 +1,9 @@
+rk628-media-initd (0.1.0-2) unstable; urgency=medium
+
+  * Drop the dependency on the RK628 driver package.
+
+ -- Luo Jun <luojun@radxa.com>  Tue, 01 Dec 2026 11:19:17 +0800
+
 rk628-media-initd (0.1.0-1) unstable; urgency=medium
 
   * Initial package for one-time RK628 video capture initialization on
